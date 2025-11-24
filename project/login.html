@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>RDC Login</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link rel="stylesheet" href="login.css"/></head><body>
+<div class="login-bg"></div>
+<div class="login-wrapper">
+  <div class="login-card">
+    <div class="login-header">
+      <div style="margin-bottom:12px;">
+        <div style="font-size:40px;font-weight:900;color:#ff6b6b">RDC</div>
+        <h2 style="margin-top:8px;color:#eaffff;font-size:18px">Ruchita Design Company</h2>
+        <p class="subtitle">Sign in to your RDC account</p>
+      </div>
+    </div>
+    <div class="login-form">
+      <label for="email">Email</label>
+      <input id="email" type="email" placeholder="you@example.com" autocomplete="username"/>
+      <label for="password">Password</label>
+      <input id="password" type="password" placeholder="••••••" autocomplete="current-password"/>
+      <small id="errorMsg"></small>
+      <button class="btn-login" id="loginBtn" type="button"><i class="fa-solid fa-right-to-bracket"></i> Login</button>
+      <button class="btn-demo" id="demoBtn" type="button"><i class="fa-solid fa-wand-sparkles"></i> Demo Login</button>
+    </div>
+  </div>
+</div>
+<script src="login.js"></script></body></html>

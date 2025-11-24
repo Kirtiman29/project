@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RDC - Dashboard (Rebranded)</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-wrap">
+    <header class="topbar" role="banner">
+      <div class="brand">
+        <div class="brand-main">RDC</div>
+      </div>
+
+      <div class="top-actions" id="topActions" role="navigation">
+        <button class="btn ghost" id="helpBtn" type="button"><i class="fa-solid fa-circle-info"></i> Help</button>
+        <button class="btn outline" id="loginBtn" type="button" style="display:none"><i class="fa-solid fa-right-to-bracket"></i> Login</button>
+        <div id="userWrap" style="display:none;align-items:center;gap:10px" aria-hidden="true">
+          <span id="userName"></span>
+          <button class="btn outline" id="logoutReal" type="button"><i class="fa-solid fa-right-from-bracket"></i> Logout</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero" aria-labelledby="heroTitle">
+        <h1 id="heroTitle">Welcome to <span>RDC</span></h1>
+        <p class="subtitle">Design ops & productivity — reimagined</p>
+      </section>
+
+      <!-- Grid now set to show max 5 cards per row -->
+      <section class="grid" id="cardsGrid" aria-label="Applications">
+        <div class="card" data-module="checklist" tabindex="0"><i class="fa-solid fa-clipboard-check fa-2x"></i><span>Checklist</span></div>
+        <div class="card" data-module="delegation" tabindex="0"><i class="fa-solid fa-user-friends fa-2x"></i><span>Delegation</span></div>
+        <div class="card" data-module="designerDaily" tabindex="0"><i class="fa-solid fa-calendar-day fa-2x"></i><span>Designer Daily</span></div>
+        <div class="card" data-module="designerChanges" tabindex="0"><i class="fa-solid fa-pencil-ruler fa-2x"></i><span>Changes</span></div>
+        <div class="card" data-module="weeklySchedule" tabindex="0"><i class="fa-solid fa-calendar-week fa-2x"></i><span>Weekly</span></div>
+
+        <div class="card" data-module="leave" tabindex="0"><i class="fa-solid fa-plane-departure fa-2x"></i><span>Leave</span></div>
+        <div class="card" data-module="produced" tabindex="0"><i class="fa-solid fa-industry fa-2x"></i><span>Produced</span></div>
+        <div class="card" data-module="selected" tabindex="0"><i class="fa-solid fa-thumbs-up fa-2x"></i><span>Selected</span></div>
+        <div class="card" data-module="employee" tabindex="0"><i class="fa-solid fa-medal fa-2x"></i><span>Employee</span></div>
+        <div class="card" data-module="courier" tabindex="0"><i class="fa-solid fa-shipping-fast fa-2x"></i><span>Courier</span></div>
+
+        <div class="card" data-module="adminDb" tabindex="0"><i class="fa-solid fa-server fa-2x"></i><span>Admin DB</span></div>
+        <div class="card" data-module="paperInk" tabindex="0"><i class="fa-solid fa-boxes-packing fa-2x"></i><span>Paper & Ink</span></div>
+        <div class="card" data-module="clientComplaint" tabindex="0"><i class="fa-solid fa-headset fa-2x"></i><span>Complaints</span></div>
+        <div class="card" data-module="designDetails" tabindex="0"><i class="fa-solid fa-id-card fa-2x"></i><span>Details</span></div>
+      </section>
+
+      <button class="fab" id="chatToggle" aria-label="Open chat" type="button"><i class="fa-solid fa-comments"></i></button>
+
+      <div class="chat-window" id="chatWindow" aria-hidden="true" role="dialog" aria-label="Team chat">
+        <div class="chat-header">
+          Team Chat
+          <button class="icon-btn" id="chatClose" aria-label="Close chat" type="button"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="chat-body" id="chatBody" role="log" aria-live="polite"></div>
+        <div class="chat-input" role="form">
+          <button class="icon-btn attach" aria-label="Attach" type="button"><i class="fa-solid fa-paperclip"></i></button>
+          <input id="chatInput" placeholder="Type a message..." aria-label="Type a message" />
+          <button class="btn send" id="sendMsg" aria-label="Send message" type="button"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i></button>
+        </div>
+      </div>
+
+      <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
+        <div class="modal-card" role="document">
+          <div class="modal-header">
+            <h3 id="modalTitle">Module</h3>
+            <button class="icon-btn" id="modalClose" aria-label="Close modal" type="button"><i class="fa-solid fa-xmark"></i></button>
+          </div>
+          <div class="modal-body" id="modalBody"></div>
+        </div>
+      </div>
+
+    </main>
+
+    <footer class="footer" role="contentinfo"></footer>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
